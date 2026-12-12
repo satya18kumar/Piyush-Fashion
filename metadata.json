@@ -1,0 +1,6 @@
+{
+  "name": "Piyush Fashion",
+  "description": "Local footwear boutique app for browsing shoes, booking sizes for in-store pickup, and managing shop inventory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
